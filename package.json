@@ -1,0 +1,18 @@
+{
+  "name": "hexa-portfolio-forever",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@unocss/preset-attributify": "^66.7.5",
+    "@unocss/preset-typography": "^66.7.5",
+    "@unocss/preset-wind": "^66.7.5",
+    "unocss": "^66.7.5",
+    "vite": "^8.1.5",
+    "vite-plugin-haxe": "^0.1.2"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
